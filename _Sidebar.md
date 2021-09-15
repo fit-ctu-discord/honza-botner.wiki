@@ -1,5 +1,5 @@
 Features:
-- [Emotes](wiki/Emotes)
+- [Emotes](Emotes)
 - [Fun](Fun)
 - [Pinning](Pinning)
 - [Polls](Polls)
